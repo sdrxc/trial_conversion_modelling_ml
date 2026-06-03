@@ -1,7 +1,4 @@
 # Trial Conversion Analysis and Predictive Modeling  
-### Created By: Soumya Deep Roy
-### Submitted on: 14th May, 2026
----
 
 ## Primary Task
 Build a predictive model to determine whether a user converts (`converted`) using the dataset provided in `trial_users.csv`.

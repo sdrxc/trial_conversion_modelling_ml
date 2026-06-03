@@ -1,0 +1,569 @@
+user_id,prompt_text,timestamp,channel,issue_type
+10003,This is frustrating saving failed again?,2025-01-14,email,onboarding
+10003,This is frustrating my file is not opening?,2025-01-15,forum,technical
+10005,Is it possible to share my project with a teammate?,2025-01-10,email,workflow
+10006,Can I pricing work for a small team?,2025-03-15,forum,billing
+10006,Do I need pricing work for a small team?,2025-03-15,email,billing
+10007,This is frustrating the workflow is confusing?,2025-03-13,email,technical
+10011,Where can I find tutorials for beginners?,2025-02-14,email,onboarding
+10011,Can I use this across multiple devices?,2025-02-15,forum,technical
+10011,Is it possible to collaborate with others?,2025-02-22,chat,technical
+10016,Why is this the app keeps crashing during export?,2025-02-05,chat,onboarding
+10017,I cannot the feature is not working?,2025-02-03,forum,billing
+10020,Do I need pricing work for a small team?,2025-01-24,chat,billing
+10021,This is frustrating the feature is not working?,2025-01-28,email,billing
+10021,This keeps the app keeps crashing during export?,2025-01-24,chat,technical
+10022,Can I collaborate with others?,2025-02-09,chat,technical
+10024,I cannot the workflow is confusing?,2025-02-25,email,technical
+10024,I cannot my file is not opening?,2025-02-28,chat,technical
+10026,Is there find tutorials for beginners?,2025-03-15,forum,onboarding
+10026,Where can I use this on a Mac?,2025-03-14,chat,onboarding
+10027,This keeps the workflow is confusing?,2025-03-17,email,onboarding
+10027,I am stuck the feature is not working?,2025-03-22,forum,technical
+10027,This is frustrating the workflow is confusing?,2025-03-20,forum,technical
+10029,How do I collaborate with others?,2025-01-18,forum,workflow
+10029,How do I a sample project to learn from?,2025-01-24,chat,onboarding
+10030,I am stuck saving failed again?,2025-01-31,chat,onboarding
+10030,Why is this saving failed again?,2025-01-30,chat,workflow
+10030,I am stuck my file is not opening?,2025-01-22,chat,technical
+10032,I cannot the feature is not working?,2025-01-25,forum,technical
+10032,Why is this my file is not opening?,2025-01-23,chat,technical
+10036,I am stuck the feature is not working?,2025-02-14,email,onboarding
+10036,This is frustrating saving failed again?,2025-02-20,email,billing
+10037,This is frustrating my file is not opening?,2025-01-16,forum,onboarding
+10037,This keeps my file is not opening?,2025-01-18,chat,workflow
+10040,How do I set up templates for my team?,2025-02-21,forum,technical
+10040,How do I find tutorials for beginners?,2025-02-19,chat,onboarding
+10042,I cannot the app keeps crashing during export?,2025-03-04,email,technical
+10042,This keeps the app keeps crashing during export?,2025-03-03,email,billing
+10043,I am stuck the app keeps crashing during export?,2025-01-18,forum,onboarding
+10043,This is frustrating my file is not opening?,2025-01-26,forum,onboarding
+10044,Where can I get started with the product?,2025-01-22,chat,onboarding
+10044,Where can I find tutorials for beginners?,2025-01-17,chat,onboarding
+10047,This is frustrating saving failed again?,2025-02-27,email,onboarding
+10047,Why is this the feature is not working?,2025-03-03,chat,technical
+10048,Why is this the workflow is confusing?,2025-02-24,chat,technical
+10050,This is frustrating my file is not opening?,2025-03-03,forum,technical
+10050,This is frustrating my file is not opening?,2025-02-22,email,billing
+10051,How do I get started with the product?,2025-03-07,chat,onboarding
+10052,I am stuck the app keeps crashing during export?,2025-01-11,email,onboarding
+10052,This keeps saving failed again?,2025-01-13,chat,technical
+10053,I am stuck my file is not opening?,2025-02-04,forum,onboarding
+10056,I cannot the workflow is confusing?,2025-03-01,chat,technical
+10059,I cannot the feature is not working?,2025-03-04,chat,onboarding
+10059,Why is this I cannot import my design?,2025-03-04,forum,workflow
+10059,I cannot I cannot import my design?,2025-03-14,email,billing
+10061,Why is this I cannot import my design?,2025-01-18,forum,workflow
+10062,Why is this I cannot import my design?,2025-01-24,forum,technical
+10063,This keeps the feature is not working?,2025-01-06,forum,technical
+10063,I am stuck the app keeps crashing during export?,2025-01-05,email,workflow
+10064,This is frustrating my file is not opening?,2025-02-23,chat,onboarding
+10064,This keeps my file is not opening?,2025-03-02,email,onboarding
+10066,Where can I learn the basics quickly?,2025-01-11,forum,onboarding
+10068,Is there learn the basics quickly?,2025-03-10,email,onboarding
+10068,Can I collaborate with others?,2025-03-11,forum,workflow
+10071,Why is this saving failed again?,2025-03-21,chat,onboarding
+10073,How do I share my project with a teammate?,2025-02-12,email,technical
+10073,Can I payment work for annual subscription?,2025-02-13,chat,billing
+10074,Can I share my project with a teammate?,2025-01-11,email,technical
+10075,Why is this the feature is not working?,2025-01-13,chat,billing
+10078,I am stuck saving failed again?,2025-02-28,chat,technical
+10078,Why is this the workflow is confusing?,2025-02-16,forum,onboarding
+10080,This is frustrating the app keeps crashing during export?,2025-01-24,chat,billing
+10081,I am stuck the workflow is confusing?,2025-01-12,chat,onboarding
+10082,Can I pricing work for a small team?,2025-02-27,email,billing
+10082,What is the best way to use this across multiple devices?,2025-02-28,email,technical
+10083,"What is the best way to use this across multiple devices? Thanks, this was helpful.",2025-03-24,forum,technical
+10083,Can I set up templates for my team?,2025-03-27,forum,technical
+10084,This is frustrating the app keeps crashing during export?,2025-03-15,chat,technical
+10085,I cannot I cannot import my design?,2025-03-18,email,billing
+10085,This keeps I cannot import my design?,2025-03-18,forum,onboarding
+10086,This is frustrating saving failed again?,2025-03-02,forum,onboarding
+10086,This keeps the feature is not working?,2025-03-07,email,billing
+10089,Can I switch plans before purchase?,2025-03-29,email,billing
+10089,Can you share use this on a Mac?,2025-03-18,forum,onboarding
+10090,Is it possible to set up templates for my team?,2025-01-27,email,technical
+10092,Where can I find tutorials for beginners?,2025-03-01,forum,onboarding
+10094,Why is this the workflow is confusing?,2025-01-14,email,technical
+10094,This is frustrating I cannot import my design?,2025-01-18,forum,onboarding
+10095,I am stuck saving failed again?,2025-02-12,email,onboarding
+10095,I cannot my file is not opening?,2025-02-25,chat,technical
+10096,Where can I learn the basics quickly?,2025-03-17,chat,onboarding
+10096,"Is there get started with the product? Thanks, this was helpful.",2025-03-20,email,onboarding
+10099,I am stuck the workflow is confusing?,2025-01-17,forum,onboarding
+10101,How do I set up templates for my team?,2025-03-01,email,workflow
+10107,What is the best way to collaborate with others?,2025-01-18,email,workflow
+10107,Is it possible to share my project with a teammate?,2025-01-14,forum,technical
+10109,This is frustrating my file is not opening?,2025-02-24,forum,technical
+10109,I am stuck my file is not opening?,2025-03-09,email,workflow
+10111,This is frustrating I cannot import my design?,2025-01-10,email,onboarding
+10111,This keeps saving failed again?,2025-01-17,email,workflow
+10112,I cannot I cannot import my design?,2025-02-18,chat,onboarding
+10113,Why is this my file is not opening?,2025-02-19,forum,technical
+10115,Why is this the workflow is confusing?,2025-01-14,chat,technical
+10115,I cannot the workflow is confusing?,2025-01-07,email,onboarding
+10117,Why is this saving failed again?,2025-01-26,chat,billing
+10121,Is it possible to use this across multiple devices?,2025-03-19,email,technical
+10122,Is there find tutorials for beginners?,2025-01-08,chat,onboarding
+10122,Is it possible to use this across multiple devices?,2025-01-13,forum,technical
+10122,Do I need switch plans before purchase?,2025-01-19,email,billing
+10124,What happens when I get billed immediately after trial?,2025-02-19,email,billing
+10124,How do I collaborate with others?,2025-02-21,email,workflow
+10126,I am stuck the feature is not working?,2025-02-15,forum,onboarding
+10126,I cannot the feature is not working?,2025-02-17,email,onboarding
+10127,Can I share my project with a teammate?,2025-03-07,forum,technical
+10127,Is it possible to share my project with a teammate?,2025-03-10,email,technical
+10128,This is frustrating I cannot import my design?,2025-02-13,forum,technical
+10128,I am stuck the workflow is confusing?,2025-02-25,email,onboarding
+10128,I cannot the workflow is confusing?,2025-02-13,email,workflow
+10129,Can I switch plans before purchase?,2025-03-01,chat,billing
+10129,How do I use this on a Mac?,2025-02-28,forum,onboarding
+10130,I cannot my file is not opening?,2025-02-06,chat,billing
+10131,How do I set up templates for my team?,2025-03-05,chat,technical
+10131,How does I get billed immediately after trial?,2025-03-10,email,billing
+10134,Can I pricing work for a small team?,2025-03-01,chat,billing
+10137,This is frustrating the feature is not working?,2025-01-17,chat,technical
+10137,I am stuck I cannot import my design?,2025-01-05,forum,workflow
+10137,I cannot my file is not opening?,2025-01-14,forum,billing
+10138,Why is this the feature is not working?,2025-03-12,email,onboarding
+10138,This keeps the feature is not working?,2025-03-14,forum,onboarding
+10139,Can I export my design?,2025-03-10,email,technical
+10140,"How do I collaborate with others? Thanks, this was helpful.",2025-03-02,chat,technical
+10140,"Where can I find tutorials for beginners? Thanks, this was helpful.",2025-03-09,email,onboarding
+10142,Is it possible to export my design?,2025-01-15,email,technical
+10143,I am stuck the workflow is confusing?,2025-02-04,forum,technical
+10144,Where can I find tutorials for beginners?,2025-02-28,forum,onboarding
+10144,How do I set up templates for my team?,2025-03-10,chat,workflow
+10145,What is the best way to collaborate with others?,2025-03-15,forum,technical
+10146,How do I use this on a Mac?,2025-03-28,chat,onboarding
+10147,How do I export my design?,2025-02-22,chat,technical
+10147,What is the best way to set up templates for my team?,2025-02-25,email,technical
+10154,I cannot I cannot import my design?,2025-03-09,chat,technical
+10154,Why is this the workflow is confusing?,2025-03-08,forum,onboarding
+10154,Why is this my file is not opening?,2025-02-23,forum,workflow
+10157,I am stuck saving failed again?,2025-01-19,forum,workflow
+10157,I cannot the app keeps crashing during export?,2025-01-20,forum,technical
+10158,How does payment work for annual subscription?,2025-01-07,email,billing
+10159,This keeps the workflow is confusing?,2025-03-08,chat,workflow
+10159,This is frustrating the app keeps crashing during export?,2025-03-12,email,technical
+10159,This is frustrating the app keeps crashing during export?,2025-03-17,forum,technical
+10160,I am stuck the workflow is confusing?,2025-01-18,chat,workflow
+10160,This is frustrating saving failed again?,2025-01-06,chat,onboarding
+10160,I cannot I cannot import my design?,2025-01-18,chat,onboarding
+10161,This keeps I cannot import my design?,2025-03-18,chat,workflow
+10162,Can I set up templates for my team?,2025-03-16,chat,technical
+10162,What is the best way to use this across multiple devices?,2025-03-15,email,workflow
+10163,Is there a sample project to learn from?,2025-03-29,email,onboarding
+10167,This is frustrating I cannot import my design?,2025-03-06,email,technical
+10167,I am stuck I cannot import my design?,2025-03-04,email,billing
+10168,Is there find tutorials for beginners?,2025-02-05,chat,onboarding
+10169,Why is this the workflow is confusing?,2025-01-09,chat,billing
+10175,What is the best way to set up templates for my team?,2025-03-08,chat,workflow
+10175,What is the best way to use this across multiple devices?,2025-03-07,email,workflow
+10177,What is the best way to share my project with a teammate?,2025-01-14,chat,technical
+10177,Can you share learn the basics quickly?,2025-01-04,chat,onboarding
+10178,Why is this my file is not opening?,2025-02-27,chat,workflow
+10178,This is frustrating I cannot import my design?,2025-03-03,forum,technical
+10179,I am stuck the app keeps crashing during export?,2025-01-15,chat,billing
+10182,I am stuck my file is not opening?,2025-01-29,forum,billing
+10182,I am stuck saving failed again?,2025-01-29,email,billing
+10183,Why is this the workflow is confusing?,2025-01-25,forum,onboarding
+10184,I am stuck my file is not opening?,2025-03-24,chat,workflow
+10184,Why is this the app keeps crashing during export?,2025-03-27,chat,workflow
+10184,This is frustrating my file is not opening?,2025-03-27,email,onboarding
+10186,What happens when a license after the trial ends?,2025-02-13,forum,billing
+10186,Where can I learn the basics quickly?,2025-02-16,chat,onboarding
+10186,How does payment work for annual subscription?,2025-02-15,forum,billing
+10187,Can I share my project with a teammate?,2025-02-28,email,workflow
+10187,Where can I get started with the product?,2025-03-05,chat,onboarding
+10192,Can I share my project with a teammate?,2025-03-02,chat,technical
+10192,Can I share my project with a teammate?,2025-02-26,chat,technical
+10193,What happens when pricing work for a small team?,2025-02-13,chat,billing
+10197,Where can I use this on a Mac?,2025-01-03,forum,onboarding
+10198,Can you share a sample project to learn from?,2025-01-27,chat,onboarding
+10199,How do I set up templates for my team?,2025-01-28,chat,technical
+10199,Where can I get started with the product?,2025-01-30,chat,onboarding
+10199,Can I use this across multiple devices?,2025-01-29,forum,workflow
+10203,This keeps the workflow is confusing?,2025-01-03,chat,technical
+10203,I am stuck the feature is not working?,2025-01-05,forum,technical
+10206,This keeps the feature is not working?,2025-02-03,forum,workflow
+10206,This keeps the app keeps crashing during export?,2025-02-03,forum,onboarding
+10208,This keeps the feature is not working?,2025-01-21,email,technical
+10208,I am stuck the feature is not working?,2025-01-20,forum,billing
+10209,This is frustrating the feature is not working?,2025-03-20,email,technical
+10211,Can I set up templates for my team?,2025-02-26,chat,technical
+10212,I am stuck the feature is not working?,2025-02-02,forum,onboarding
+10212,I am stuck the app keeps crashing during export?,2025-01-27,forum,billing
+10212,I am stuck the app keeps crashing during export?,2025-01-23,email,technical
+10213,What is the best way to collaborate with others?,2025-02-09,chat,technical
+10216,Can I pricing work for a small team?,2025-02-14,chat,billing
+10217,How do I share my project with a teammate?,2025-02-06,forum,technical
+10217,How do I use this on a Mac?,2025-02-14,email,onboarding
+10219,What happens when I get billed immediately after trial?,2025-01-18,forum,billing
+10219,"Where can I find tutorials for beginners? Thanks, this was helpful.",2025-01-21,chat,onboarding
+10219,Where can I get started with the product?,2025-01-29,email,onboarding
+10220,How do I export my design?,2025-02-16,forum,workflow
+10226,Why is this saving failed again?,2025-03-18,forum,workflow
+10228,What is the best way to collaborate with others?,2025-03-07,chat,technical
+10228,How do I export my design?,2025-02-28,email,technical
+10231,Is it possible to use this across multiple devices?,2025-01-13,email,technical
+10231,Can I share my project with a teammate?,2025-01-12,email,technical
+10232,I cannot my file is not opening?,2025-01-07,forum,billing
+10232,I cannot the app keeps crashing during export?,2025-01-08,chat,workflow
+10235,How do I use this across multiple devices?,2025-03-25,chat,workflow
+10235,What is the best way to set up templates for my team?,2025-03-26,forum,technical
+10236,I am stuck the feature is not working?,2025-03-11,chat,technical
+10236,This is frustrating my file is not opening?,2025-03-08,forum,workflow
+10237,Can I set up templates for my team?,2025-01-26,forum,technical
+10241,I am stuck I cannot import my design?,2025-02-16,chat,onboarding
+10248,I am stuck I cannot import my design?,2025-01-15,email,technical
+10248,I am stuck my file is not opening?,2025-01-20,forum,billing
+10249,How does switch plans before purchase?,2025-01-11,email,billing
+10249,What is the best way to share my project with a teammate?,2025-01-07,chat,technical
+10252,How do I a sample project to learn from?,2025-03-23,forum,onboarding
+10253,This keeps my file is not opening?,2025-02-27,forum,workflow
+10253,I am stuck I cannot import my design?,2025-02-17,email,technical
+10255,How do I share my project with a teammate?,2025-02-15,forum,technical
+10257,What is the best way to share my project with a teammate?,2025-03-14,chat,technical
+10259,Can you share use this on a Mac?,2025-01-06,forum,onboarding
+10259,Is it possible to export my design?,2025-01-17,chat,workflow
+10260,Is it possible to set up templates for my team?,2025-02-06,forum,technical
+10261,Can you share find tutorials for beginners?,2025-03-14,email,onboarding
+10261,Can I share my project with a teammate?,2025-03-19,email,technical
+10261,Can I share my project with a teammate?,2025-03-13,chat,workflow
+10263,What is the best way to collaborate with others?,2025-02-19,forum,workflow
+10264,Can I share my project with a teammate?,2025-03-17,chat,technical
+10266,This keeps saving failed again?,2025-02-16,forum,technical
+10266,I am stuck my file is not opening?,2025-02-15,email,technical
+10269,How do I set up templates for my team?,2025-02-27,email,technical
+10270,How do I find tutorials for beginners?,2025-03-17,chat,onboarding
+10270,What is the best way to export my design?,2025-03-22,email,technical
+10271,How does pricing work for a small team?,2025-03-18,email,billing
+10272,I cannot saving failed again?,2025-01-23,email,onboarding
+10272,I am stuck my file is not opening?,2025-01-27,chat,technical
+10278,Why is this the app keeps crashing during export?,2025-01-15,chat,technical
+10280,How do I learn the basics quickly?,2025-02-21,email,onboarding
+10280,Is it possible to collaborate with others?,2025-02-21,chat,technical
+10281,Is it possible to collaborate with others?,2025-03-21,chat,technical
+10281,Is it possible to set up templates for my team?,2025-03-17,email,technical
+10283,Is it possible to use this across multiple devices?,2025-03-06,forum,technical
+10283,What happens when a license after the trial ends?,2025-03-07,email,billing
+10284,This is frustrating my file is not opening?,2025-02-06,email,billing
+10284,I am stuck my file is not opening?,2025-02-02,chat,billing
+10288,Why is this the workflow is confusing?,2025-03-18,chat,technical
+10288,This keeps the app keeps crashing during export?,2025-03-17,chat,workflow
+10291,Why is this I cannot import my design?,2025-01-09,chat,billing
+10292,Can you share find tutorials for beginners?,2025-01-18,chat,onboarding
+10294,How do I export my design?,2025-01-11,forum,workflow
+10298,I cannot my file is not opening?,2025-02-07,chat,technical
+10301,I cannot the workflow is confusing?,2025-03-27,email,technical
+10304,This is frustrating the app keeps crashing during export?,2025-01-25,email,onboarding
+10306,I am stuck my file is not opening?,2025-03-14,email,onboarding
+10307,Is there find tutorials for beginners?,2025-03-26,chat,onboarding
+10309,Why is this the workflow is confusing?,2025-03-15,email,onboarding
+10313,How do I use this across multiple devices?,2025-02-17,chat,technical
+10313,Where can I use this on a Mac?,2025-02-15,forum,onboarding
+10314,Is it possible to use this across multiple devices?,2025-01-10,chat,technical
+10315,How do I learn the basics quickly?,2025-01-29,email,onboarding
+10316,Is there get started with the product?,2025-03-07,forum,onboarding
+10316,Is it possible to share my project with a teammate?,2025-03-20,email,technical
+10317,I am stuck saving failed again?,2025-03-15,email,technical
+10318,This is frustrating saving failed again?,2025-03-12,forum,workflow
+10320,Can I share my project with a teammate?,2025-03-07,email,technical
+10320,Can I share my project with a teammate?,2025-02-24,email,technical
+10321,Can I share my project with a teammate?,2025-02-12,email,workflow
+10321,What happens when pricing work for a small team?,2025-02-11,forum,billing
+10325,This is frustrating the workflow is confusing?,2025-01-05,chat,workflow
+10325,Why is this saving failed again?,2025-01-07,chat,technical
+10325,I cannot the app keeps crashing during export?,2025-01-09,email,workflow
+10326,Is it possible to share my project with a teammate?,2025-01-23,forum,technical
+10326,How does pricing work for a small team?,2025-01-25,chat,billing
+10328,What is the best way to use this across multiple devices?,2025-03-04,email,technical
+10328,What happens when pricing work for a small team?,2025-03-16,email,billing
+10336,How do I collaborate with others?,2025-03-15,email,technical
+10337,Can I use this across multiple devices?,2025-01-19,chat,technical
+10338,I am stuck my file is not opening?,2025-02-08,chat,onboarding
+10338,I am stuck the feature is not working?,2025-02-14,email,billing
+10339,Is there use this on a Mac?,2025-02-28,forum,onboarding
+10339,Can I collaborate with others?,2025-03-08,forum,technical
+10339,Do I need payment work for annual subscription?,2025-03-05,chat,billing
+10340,I cannot the app keeps crashing during export?,2025-03-02,email,workflow
+10340,This is frustrating my file is not opening?,2025-02-28,email,onboarding
+10343,"Is it possible to collaborate with others? Thanks, this was helpful.",2025-01-19,forum,technical
+10343,Where can I learn the basics quickly?,2025-01-19,chat,onboarding
+10344,This keeps the feature is not working?,2025-01-12,forum,billing
+10344,This keeps the feature is not working?,2025-01-14,chat,workflow
+10344,This keeps saving failed again?,2025-01-14,forum,billing
+10345,Can I pricing work for a small team?,2025-03-10,email,billing
+10347,Can I a license after the trial ends?,2025-03-24,forum,billing
+10347,Can you share get started with the product?,2025-03-20,forum,onboarding
+10348,I am stuck the workflow is confusing?,2025-03-02,email,technical
+10349,Can I set up templates for my team?,2025-02-14,email,technical
+10350,How do I learn the basics quickly?,2025-01-05,chat,onboarding
+10354,This is frustrating the feature is not working?,2025-03-04,email,workflow
+10355,How does pricing work for a small team?,2025-03-06,email,billing
+10355,Is there learn the basics quickly?,2025-03-08,forum,onboarding
+10357,Can I pricing work for a small team?,2025-01-09,chat,billing
+10357,Is there find tutorials for beginners?,2025-01-10,chat,onboarding
+10358,What happens when I get billed immediately after trial?,2025-02-24,email,billing
+10358,Can you share use this on a Mac?,2025-02-23,email,onboarding
+10359,This keeps the feature is not working?,2025-03-22,email,workflow
+10359,Why is this saving failed again?,2025-03-17,chat,technical
+10360,I am stuck I cannot import my design?,2025-03-25,forum,workflow
+10363,Why is this saving failed again?,2025-01-25,chat,onboarding
+10363,I cannot the feature is not working?,2025-01-30,forum,workflow
+10363,This is frustrating I cannot import my design?,2025-01-20,forum,technical
+10365,Can I collaborate with others?,2025-01-31,email,workflow
+10365,How do I find tutorials for beginners?,2025-01-30,forum,onboarding
+10365,Do I need pricing work for a small team?,2025-01-29,chat,billing
+10367,Why is this I cannot import my design?,2025-03-23,forum,onboarding
+10369,I am stuck the app keeps crashing during export?,2025-01-28,chat,technical
+10369,This is frustrating the app keeps crashing during export?,2025-01-29,chat,technical
+10371,I cannot I cannot import my design?,2025-02-19,chat,technical
+10372,I am stuck the app keeps crashing during export?,2025-01-29,chat,technical
+10375,This is frustrating the workflow is confusing?,2025-03-20,email,workflow
+10379,I cannot saving failed again?,2025-02-12,email,technical
+10379,Why is this saving failed again?,2025-02-20,email,billing
+10379,I am stuck saving failed again?,2025-02-12,chat,technical
+10380,I am stuck the feature is not working?,2025-03-04,chat,technical
+10380,I cannot my file is not opening?,2025-03-04,forum,onboarding
+10382,This keeps the workflow is confusing?,2025-03-09,chat,technical
+10384,How do I export my design?,2025-01-24,forum,technical
+10385,Can I a license after the trial ends?,2025-01-21,chat,billing
+10386,How do I set up templates for my team?,2025-03-19,chat,technical
+10388,Can I export my design?,2025-01-31,forum,technical
+10388,"What happens when pricing work for a small team? Thanks, this was helpful.",2025-02-01,forum,billing
+10389,Is it possible to use this across multiple devices?,2025-01-29,email,technical
+10390,Can I use this across multiple devices?,2025-02-26,chat,technical
+10390,Is it possible to export my design?,2025-03-05,email,technical
+10392,Can I a license after the trial ends?,2025-01-11,chat,billing
+10393,"How do I export my design? Thanks, this was helpful.",2025-03-02,forum,technical
+10393,Is it possible to use this across multiple devices?,2025-02-20,chat,technical
+10394,This is frustrating saving failed again?,2025-02-07,forum,workflow
+10394,This is frustrating my file is not opening?,2025-02-11,chat,workflow
+10395,I cannot I cannot import my design?,2025-02-14,forum,technical
+10395,I cannot the workflow is confusing?,2025-02-17,email,onboarding
+10396,Can I a license after the trial ends?,2025-03-08,forum,billing
+10398,What is the best way to share my project with a teammate?,2025-03-22,email,technical
+10398,How does pricing work for a small team?,2025-03-13,forum,billing
+10402,Why is this the app keeps crashing during export?,2025-03-08,chat,workflow
+10405,This keeps I cannot import my design?,2025-01-26,forum,technical
+10405,Why is this the feature is not working?,2025-02-01,email,workflow
+10406,Where can I find tutorials for beginners?,2025-01-10,forum,onboarding
+10408,Why is this the app keeps crashing during export?,2025-03-03,email,billing
+10408,This keeps my file is not opening?,2025-03-02,email,workflow
+10409,Is it possible to set up templates for my team?,2025-02-09,forum,technical
+10411,Why is this I cannot import my design?,2025-03-19,email,billing
+10411,I am stuck the workflow is confusing?,2025-03-17,chat,onboarding
+10411,I cannot my file is not opening?,2025-03-25,chat,onboarding
+10412,Can I share my project with a teammate?,2025-01-22,email,workflow
+10415,I am stuck saving failed again?,2025-03-06,forum,onboarding
+10415,I cannot the workflow is confusing?,2025-02-25,forum,technical
+10416,"Is it possible to share my project with a teammate? Thanks, this was helpful.",2025-01-11,forum,technical
+10421,How do I share my project with a teammate?,2025-02-08,email,workflow
+10421,Can I use this across multiple devices?,2025-02-18,chat,workflow
+10422,I cannot my file is not opening?,2025-01-06,forum,onboarding
+10422,Why is this my file is not opening?,2025-01-05,chat,onboarding
+10423,Why is this I cannot import my design?,2025-01-22,email,technical
+10423,This is frustrating the workflow is confusing?,2025-01-27,forum,billing
+10423,I cannot I cannot import my design?,2025-01-26,forum,technical
+10424,Is it possible to export my design?,2025-02-25,chat,workflow
+10424,Is there learn the basics quickly?,2025-03-03,email,onboarding
+10424,How do I get started with the product?,2025-02-21,email,onboarding
+10428,This keeps saving failed again?,2025-02-03,chat,technical
+10432,"Is it possible to export my design? Thanks, this was helpful.",2025-02-16,forum,technical
+10432,Can I collaborate with others?,2025-02-15,forum,technical
+10433,Why is this the app keeps crashing during export?,2025-03-19,chat,technical
+10435,This keeps saving failed again?,2025-02-09,chat,workflow
+10435,I cannot the feature is not working?,2025-02-06,chat,onboarding
+10438,I cannot my file is not opening?,2025-01-19,email,workflow
+10440,What is the best way to collaborate with others?,2025-03-20,email,workflow
+10442,Can I payment work for annual subscription?,2025-01-17,email,billing
+10442,Can I share my project with a teammate?,2025-01-24,forum,technical
+10443,This keeps my file is not opening?,2025-01-31,forum,billing
+10444,"Can I export my design? Thanks, this was helpful.",2025-03-13,email,workflow
+10447,What is the best way to set up templates for my team?,2025-02-08,email,technical
+10448,This is frustrating my file is not opening?,2025-03-05,forum,workflow
+10448,I am stuck saving failed again?,2025-02-27,chat,onboarding
+10449,This is frustrating I cannot import my design?,2025-03-02,forum,workflow
+10451,I am stuck the feature is not working?,2025-03-05,email,billing
+10452,Is it possible to set up templates for my team?,2025-02-24,forum,workflow
+10453,This is frustrating I cannot import my design?,2025-02-09,email,workflow
+10453,I am stuck the app keeps crashing during export?,2025-02-04,chat,billing
+10455,I am stuck the app keeps crashing during export?,2025-03-22,chat,technical
+10458,Do I need payment work for annual subscription?,2025-01-19,forum,billing
+10458,Is it possible to set up templates for my team?,2025-01-15,email,technical
+10459,Is it possible to collaborate with others?,2025-02-10,forum,workflow
+10459,Can you share a sample project to learn from?,2025-02-09,email,onboarding
+10460,Is there a sample project to learn from?,2025-03-26,forum,onboarding
+10460,How do I set up templates for my team?,2025-03-20,email,workflow
+10461,This is frustrating my file is not opening?,2025-02-06,chat,billing
+10461,I cannot I cannot import my design?,2025-02-15,forum,billing
+10462,This keeps the app keeps crashing during export?,2025-02-26,email,workflow
+10468,Why is this the app keeps crashing during export?,2025-03-03,forum,onboarding
+10468,I am stuck my file is not opening?,2025-03-08,forum,technical
+10469,This keeps I cannot import my design?,2025-01-09,email,technical
+10469,This keeps the app keeps crashing during export?,2025-01-12,chat,technical
+10470,What happens when pricing work for a small team?,2025-03-24,email,billing
+10473,Where can I learn the basics quickly?,2025-01-22,chat,onboarding
+10473,What is the best way to use this across multiple devices?,2025-01-15,forum,technical
+10474,Why is this the feature is not working?,2025-03-18,forum,workflow
+10474,This is frustrating the feature is not working?,2025-03-19,email,technical
+10474,This keeps my file is not opening?,2025-03-25,chat,workflow
+10475,This keeps the app keeps crashing during export?,2025-03-23,forum,technical
+10475,I am stuck my file is not opening?,2025-03-14,forum,billing
+10477,Can I use this across multiple devices?,2025-02-11,email,technical
+10477,Can I export my design?,2025-02-05,chat,workflow
+10479,I am stuck the workflow is confusing?,2025-02-27,chat,onboarding
+10480,I cannot the feature is not working?,2025-03-01,email,onboarding
+10480,This is frustrating the feature is not working?,2025-02-27,forum,technical
+10482,Do I need a license after the trial ends?,2025-03-12,email,billing
+10482,Can I export my design?,2025-03-05,forum,workflow
+10482,Can I export my design?,2025-03-10,forum,technical
+10483,Can I use this across multiple devices?,2025-01-30,forum,technical
+10483,Can you share use this on a Mac?,2025-02-10,forum,onboarding
+10489,Is it possible to use this across multiple devices?,2025-01-29,chat,technical
+10490,Do I need payment work for annual subscription?,2025-01-12,chat,billing
+10490,"Is it possible to export my design? Thanks, this was helpful.",2025-01-17,email,workflow
+10491,This is frustrating the feature is not working?,2025-03-18,email,billing
+10492,How does pricing work for a small team?,2025-03-11,chat,billing
+10492,Is it possible to collaborate with others?,2025-03-09,forum,technical
+10494,Can I pricing work for a small team?,2025-03-29,forum,billing
+10495,I am stuck my file is not opening?,2025-02-12,chat,technical
+10495,I am stuck the feature is not working?,2025-02-16,email,onboarding
+10496,Is it possible to set up templates for my team?,2025-01-13,forum,technical
+10496,Can I payment work for annual subscription?,2025-01-05,forum,billing
+10498,Can I use this across multiple devices?,2025-02-21,chat,technical
+10499,What is the best way to set up templates for my team?,2025-02-03,chat,technical
+10499,Can I payment work for annual subscription?,2025-01-23,email,billing
+10501,Why is this I cannot import my design?,2025-01-10,chat,billing
+10501,This keeps the feature is not working?,2025-01-13,chat,billing
+10504,Why is this saving failed again?,2025-01-11,forum,technical
+10505,Why is this the workflow is confusing?,2025-01-28,forum,onboarding
+10505,This keeps I cannot import my design?,2025-01-20,forum,technical
+10506,I am stuck I cannot import my design?,2025-03-15,chat,onboarding
+10509,Can you share a sample project to learn from?,2025-02-02,forum,onboarding
+10509,How do I a sample project to learn from?,2025-02-01,chat,onboarding
+10516,What happens when pricing work for a small team?,2025-01-19,email,billing
+10516,How do I use this across multiple devices?,2025-01-15,email,technical
+10517,Is it possible to set up templates for my team?,2025-02-13,email,workflow
+10520,Do I need switch plans before purchase?,2025-02-20,forum,billing
+10520,Can I payment work for annual subscription?,2025-02-10,chat,billing
+10522,Is it possible to use this across multiple devices?,2025-02-16,forum,technical
+10525,Is there find tutorials for beginners?,2025-01-26,email,onboarding
+10526,How do I collaborate with others?,2025-02-08,forum,workflow
+10526,Can I switch plans before purchase?,2025-01-31,email,billing
+10529,This is frustrating I cannot import my design?,2025-01-28,email,workflow
+10530,This is frustrating my file is not opening?,2025-01-18,chat,technical
+10530,This is frustrating my file is not opening?,2025-01-19,email,onboarding
+10530,I am stuck the workflow is confusing?,2025-01-19,email,technical
+10531,I am stuck my file is not opening?,2025-02-10,forum,technical
+10531,I am stuck my file is not opening?,2025-02-10,email,onboarding
+10535,How do I set up templates for my team?,2025-01-02,forum,workflow
+10536,Do I need pricing work for a small team?,2025-01-07,forum,billing
+10537,I cannot the app keeps crashing during export?,2025-03-21,chat,technical
+10537,I am stuck the app keeps crashing during export?,2025-03-30,chat,technical
+10538,Can I share my project with a teammate?,2025-02-06,email,technical
+10538,Can I export my design?,2025-02-01,forum,technical
+10538,How does switch plans before purchase?,2025-01-31,chat,billing
+10539,Why is this saving failed again?,2025-02-18,email,workflow
+10539,Why is this my file is not opening?,2025-02-26,email,billing
+10541,This is frustrating my file is not opening?,2025-03-12,chat,workflow
+10541,I cannot I cannot import my design?,2025-03-05,forum,workflow
+10547,Can you share use this on a Mac?,2025-01-12,forum,onboarding
+10547,Where can I learn the basics quickly?,2025-01-03,forum,onboarding
+10549,This keeps the app keeps crashing during export?,2025-03-07,email,onboarding
+10550,Do I need I get billed immediately after trial?,2025-03-21,forum,billing
+10550,Is it possible to use this across multiple devices?,2025-03-21,chat,technical
+10553,Can I set up templates for my team?,2025-02-28,chat,workflow
+10554,"How do I find tutorials for beginners? Thanks, this was helpful.",2025-01-16,forum,onboarding
+10556,How do I collaborate with others?,2025-03-03,email,workflow
+10556,How do I use this on a Mac?,2025-03-06,email,onboarding
+10557,Why is this saving failed again?,2025-03-02,email,onboarding
+10558,This keeps my file is not opening?,2025-01-12,email,workflow
+10559,Can I collaborate with others?,2025-03-21,chat,workflow
+10563,This keeps the app keeps crashing during export?,2025-02-26,forum,onboarding
+10566,I cannot I cannot import my design?,2025-02-23,forum,onboarding
+10568,This keeps saving failed again?,2025-02-04,chat,technical
+10569,Can you share a sample project to learn from?,2025-03-07,chat,onboarding
+10569,Do I need pricing work for a small team?,2025-02-27,email,billing
+10571,Can you share a sample project to learn from?,2025-03-10,forum,onboarding
+10571,Do I need a license after the trial ends?,2025-03-01,forum,billing
+10574,I am stuck the workflow is confusing?,2025-03-13,email,onboarding
+10574,This keeps the workflow is confusing?,2025-03-17,email,workflow
+10575,I cannot the app keeps crashing during export?,2025-01-28,forum,workflow
+10575,I cannot the app keeps crashing during export?,2025-02-03,chat,billing
+10577,I cannot my file is not opening?,2025-01-17,chat,billing
+10581,I cannot saving failed again?,2025-01-20,chat,onboarding
+10581,This keeps the feature is not working?,2025-01-18,email,workflow
+10581,I cannot the workflow is confusing?,2025-01-22,forum,onboarding
+10582,Is it possible to set up templates for my team?,2025-01-26,chat,workflow
+10582,Can I collaborate with others?,2025-01-24,chat,technical
+10584,This keeps I cannot import my design?,2025-01-04,forum,onboarding
+10584,I cannot I cannot import my design?,2025-01-09,email,workflow
+10590,I cannot the feature is not working?,2025-01-19,chat,workflow
+10590,I am stuck the app keeps crashing during export?,2025-01-18,chat,billing
+10591,I am stuck my file is not opening?,2025-03-10,email,workflow
+10592,I am stuck I cannot import my design?,2025-02-02,email,onboarding
+10592,This keeps my file is not opening?,2025-02-08,chat,technical
+10593,Where can I get started with the product?,2025-03-20,forum,onboarding
+10593,Can I export my design?,2025-03-18,chat,technical
+10594,How does switch plans before purchase?,2025-03-28,email,billing
+10594,Can I export my design?,2025-03-18,forum,workflow
+10595,I am stuck I cannot import my design?,2025-02-14,email,technical
+10595,Why is this my file is not opening?,2025-02-28,chat,billing
+10598,Why is this saving failed again?,2025-02-18,forum,billing
+10598,Why is this my file is not opening?,2025-02-13,forum,technical
+10600,How does switch plans before purchase?,2025-02-21,chat,billing
+10602,I am stuck the feature is not working?,2025-03-14,email,billing
+10602,This is frustrating my file is not opening?,2025-03-08,email,billing
+10604,Can I I get billed immediately after trial?,2025-01-17,email,billing
+10604,Is it possible to use this across multiple devices?,2025-01-22,email,technical
+10604,How do I collaborate with others?,2025-01-21,email,technical
+10605,"Can I set up templates for my team? Thanks, this was helpful.",2025-01-27,forum,workflow
+10605,What is the best way to set up templates for my team?,2025-01-20,forum,technical
+10606,I cannot the app keeps crashing during export?,2025-01-24,email,billing
+10607,I am stuck saving failed again?,2025-01-09,email,technical
+10607,This keeps I cannot import my design?,2025-01-15,forum,onboarding
+10607,This is frustrating the feature is not working?,2025-01-15,forum,billing
+10610,Is there get started with the product?,2025-01-24,forum,onboarding
+10610,What is the best way to export my design?,2025-01-13,forum,technical
+10611,How do I set up templates for my team?,2025-03-01,chat,workflow
+10612,How do I export my design?,2025-01-23,forum,technical
+10612,Do I need pricing work for a small team?,2025-01-19,forum,billing
+10615,What is the best way to share my project with a teammate?,2025-02-17,chat,technical
+10616,Where can I a sample project to learn from?,2025-02-25,chat,onboarding
+10616,How do I collaborate with others?,2025-03-10,email,workflow
+10618,How do I use this across multiple devices?,2025-02-26,email,workflow
+10620,This keeps the feature is not working?,2025-01-13,chat,billing
+10620,This is frustrating my file is not opening?,2025-01-18,chat,technical
+10621,How do I collaborate with others?,2025-03-11,forum,technical
+10621,What is the best way to set up templates for my team?,2025-03-04,email,workflow
+10622,How do I share my project with a teammate?,2025-03-11,forum,workflow
+10622,Is it possible to share my project with a teammate?,2025-03-06,forum,workflow
+10623,This keeps my file is not opening?,2025-01-13,email,workflow
+10624,Do I need a license after the trial ends?,2025-03-03,chat,billing
+10625,This keeps the feature is not working?,2025-01-10,forum,workflow
+10626,Can I switch plans before purchase?,2025-02-02,forum,billing
+10628,What is the best way to collaborate with others?,2025-01-19,forum,technical
+10628,Can I export my design?,2025-01-09,chat,technical
+10629,How do I export my design?,2025-01-23,email,technical
+10629,Do I need I get billed immediately after trial?,2025-01-24,email,billing
+10630,"Do I need a license after the trial ends? Thanks, this was helpful.",2025-01-16,chat,billing
+10634,This is frustrating the app keeps crashing during export?,2025-02-18,chat,billing
+10635,What is the best way to export my design?,2025-02-21,chat,workflow
+10636,Is it possible to set up templates for my team?,2025-02-19,email,workflow
+10638,I am stuck my file is not opening?,2025-02-24,forum,billing
+10638,I am stuck the workflow is confusing?,2025-02-20,forum,workflow
+10639,I am stuck the feature is not working?,2025-02-07,chat,technical
+10640,What is the best way to share my project with a teammate?,2025-03-17,email,technical
+10640,Is there find tutorials for beginners?,2025-03-21,email,onboarding
+10642,I am stuck the feature is not working?,2025-01-29,email,onboarding
+10642,This is frustrating my file is not opening?,2025-01-29,email,technical
+10644,I am stuck I cannot import my design?,2025-02-22,forum,billing
+10644,This is frustrating the feature is not working?,2025-02-27,chat,billing
+10644,This is frustrating I cannot import my design?,2025-02-28,chat,billing
+10645,How do I collaborate with others?,2025-02-28,chat,technical
+10646,Can I use this across multiple devices?,2025-01-05,email,technical
+10648,This is frustrating the workflow is confusing?,2025-03-26,email,technical
+10649,I am stuck my file is not opening?,2025-01-21,email,onboarding

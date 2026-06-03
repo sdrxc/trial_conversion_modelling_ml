@@ -1,0 +1,55 @@
+seed: 42
+
+data:
+  data_dir: /app/data
+  files:
+    trial_users: trial_users.csv
+    product_usage: product_usage.csv
+    support_interactions: support_interactions.csv
+    community_activity: community_activity.csv
+    support_prompts: support_prompts.csv
+  date_columns:
+    trial_users: [signup_date, trial_start_date, trial_end_date]
+    support_prompts: [timestamp]
+  target: converted
+  id_column: user_id
+  drop_for_modeling: [user_id, signup_date, trial_start_date, trial_end_date]
+
+features:
+  lexicons:
+    frust: "frustrat|failed|confus|broken|not working|cannot|can'?t|stuck|annoy|hate|difficult|hard"
+    billing: "pricing|price|cost|bill|subscrib|invoice|payment|charge|refund|discount|trial"
+    onboard: "tutorial|how do i|getting started|beginner|guide|where can i|first time"
+    tech: "error|bug|crash|slow|loading|integration|api|connect|sync"
+    intent: "collaborat|team|share|export|upgrade|purchase|buy"
+  tfidf:
+    ngram_range: [1, 2]
+    min_df: 2
+    max_df: 0.9
+    sublinear_tf: true
+  missing_indicator_threshold: 0.0
+
+cv:
+  n_splits: 5
+  shuffle: true
+
+model:
+  type: lightgbm
+  params:
+    n_estimators: 600
+    learning_rate: 0.03
+    num_leaves: 31
+    min_child_samples: 15
+    subsample: 0.85
+    colsample_bytree: 0.85
+    verbosity: -1
+    n_jobs: -1
+
+artifacts:
+  model_dir: /app/artifacts
+  model_file: model.joblib
+  metadata_file: metadata.json
+
+logging:
+  level: INFO
+  format: "%(asctime)s | %(levelname)s | %(name)s | %(message)s"
